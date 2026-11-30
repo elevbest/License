@@ -475,7 +475,7 @@
       "enabled": true,
       "installed": "2026-11-04T13:33:22.597Z",
       "expires": "2027-01-04T22:59:59.000Z",
-      "validatedAt": "2026-11-30T10:54:03.098Z"
+      "validatedAt": "2026-11-29T20:28:21.421Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1336,7 +1336,7 @@
       "installed": "2026-11-29T16:46:25.968Z",
       "expires": "2027-01-04T22:59:59.000Z",
       "derived_from": "BOOKING_QUEUE",
-      "validatedAt": "2026-11-29T16:46:28.762Z"
+      "validatedAt": "2026-11-30T10:54:03.171Z"
     },
     {
       "app": "POOL_HELPER_BET9JA",
