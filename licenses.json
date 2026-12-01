@@ -1364,6 +1364,12 @@
           "pc_name": "BET9JA-PC",
           "at": "2026-12-01T07:25:02.565Z",
           "merged_from": []
+        },
+        {
+          "machine_id": "759474049C5D78BD5D6727ABC9CB36AB7DE6D4E683106E4E4AF20C3D0B69D5B8",
+          "pc_name": "USER-PC",
+          "at": "2026-12-01T07:26:40.555Z",
+          "merged_from": []
         }
       ]
     }
