@@ -1352,6 +1352,12 @@
           "pc_name": "Admin",
           "at": "2026-12-01T07:18:29.102Z",
           "merged_from": []
+        },
+        {
+          "machine_id": "1A848055206171F27DE6E5253EC6D1BBE389326906895A1D92563A3F34B2303A",
+          "pc_name": "dell-PC",
+          "at": "2026-12-01T07:21:01.370Z",
+          "merged_from": []
         }
       ]
     }
