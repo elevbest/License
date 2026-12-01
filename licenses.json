@@ -1358,6 +1358,12 @@
           "pc_name": "dell-PC",
           "at": "2026-12-01T07:21:01.370Z",
           "merged_from": []
+        },
+        {
+          "machine_id": "C432448F848DD02FF8333CFCA02A58A8CDF85B700F04094DA369FEFB3CACA8F7",
+          "pc_name": "BET9JA-PC",
+          "at": "2026-12-01T07:25:02.565Z",
+          "merged_from": []
         }
       ]
     }
