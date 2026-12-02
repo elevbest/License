@@ -726,7 +726,7 @@
       "enabled": true,
       "installed": "2026-11-08T14:50:34.006Z",
       "expires": "2027-01-04T22:59:59.000Z",
-      "validatedAt": "2026-12-02T05:36:10.062Z"
+      "validatedAt": "2026-12-01T11:09:09.008Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -744,7 +744,7 @@
           "merged_from": []
         }
       ],
-      "validatedAt": "2026-12-01T14:08:55.272Z"
+      "validatedAt": "2026-12-02T05:36:10.083Z"
     },
     {
       "app": "POOL_HELPER_BET9JA",
