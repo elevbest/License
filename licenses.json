@@ -1372,6 +1372,14 @@
           "merged_from": []
         }
       ]
+    },
+    {
+      "app": "BOOKING_QUEUE",
+      "shop_id": "5267702-CHACHIER1",
+      "machine_id": "790A90954F4691BF6160D84EB61BD6B4A967E630620EEEDAF2EA2B5C7C95F888",
+      "enabled": true,
+      "installed": "2026-12-02T11:52:16.793Z",
+      "expires": "2027-01-01T11:52:16.793Z"
     }
   ],
   "settings": {
