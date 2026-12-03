@@ -1387,7 +1387,8 @@
       "machine_id": "790A90954F4691BF6160D84EB61BD6B4A967E630620EEEDAF2EA2B5C7C95F888",
       "enabled": true,
       "installed": "2026-12-02T11:52:16.793Z",
-      "expires": "2027-01-01T11:52:16.793Z"
+      "expires": "2027-01-01T11:52:16.793Z",
+      "validatedAt": "2026-12-03T07:37:11.922Z"
     }
   ],
   "settings": {
