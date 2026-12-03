@@ -1389,6 +1389,14 @@
       "installed": "2026-12-02T11:52:16.793Z",
       "expires": "2027-01-01T11:52:16.793Z",
       "validatedAt": "2026-12-03T07:37:11.922Z"
+    },
+    {
+      "app": "POOL_HELPER_BET9JA",
+      "shop_id": "44",
+      "machine_id": "C908A62EB535DF593BE07E8E2BB2602B1F76076DC971124EB3CB86BF695998F2",
+      "enabled": true,
+      "installed": "2026-12-03T13:58:11.339Z",
+      "expires": "2027-01-02T13:58:11.339Z"
     }
   ],
   "settings": {
