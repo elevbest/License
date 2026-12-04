@@ -1397,6 +1397,14 @@
       "enabled": true,
       "installed": "2026-12-03T13:58:11.339Z",
       "expires": "2027-01-02T13:58:11.339Z"
+    },
+    {
+      "app": "BOOKING_QUEUE",
+      "shop_id": "5125538",
+      "machine_id": "AF0B1C38CCA58E24E6EC59EA87A6AFDC50CB1160FBF201DD5C6E6DAF5CCA2129",
+      "enabled": true,
+      "installed": "2026-12-04T08:37:05.652Z",
+      "expires": "2027-01-03T08:37:05.652Z"
     }
   ],
   "settings": {
