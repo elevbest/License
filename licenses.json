@@ -1414,6 +1414,14 @@
       "installed": "2026-12-04T08:37:05.652Z",
       "expires": "2027-01-03T08:37:05.652Z",
       "validatedAt": "2026-12-05T07:16:31.274Z"
+    },
+    {
+      "app": "POOL_HELPER_BETKING",
+      "shop_id": "PATRICK",
+      "machine_id": "644212895891597908DF69E9B29C16BB95BF07C254E13910DB9106479AAC99AC",
+      "enabled": true,
+      "installed": "2026-12-05T07:30:37.877Z",
+      "expires": "2027-01-04T07:30:37.877Z"
     }
   ],
   "settings": {
