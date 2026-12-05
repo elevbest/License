@@ -1423,6 +1423,14 @@
       "installed": "2026-12-05T07:30:37.877Z",
       "expires": "2027-01-04T07:30:37.877Z",
       "validatedAt": "2026-12-05T07:41:51.485Z"
+    },
+    {
+      "app": "POOL_HELPER_BET9JA",
+      "shop_id": "RAPHICO",
+      "machine_id": "6C5C3C307E34490F4FE217CDE616448220DCFEC8EE2CAAC6DE5A951954060ACA",
+      "enabled": true,
+      "installed": "2026-12-05T09:56:02.102Z",
+      "expires": "2027-01-04T09:56:02.102Z"
     }
   ],
   "settings": {
