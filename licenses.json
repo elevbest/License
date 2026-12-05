@@ -1249,7 +1249,7 @@
       "enabled": true,
       "installed": "2026-11-26T10:30:41.056Z",
       "expires": "2026-12-26T10:30:41.056Z",
-      "validatedAt": "2026-12-05T07:16:29.534Z"
+      "validatedAt": "2026-12-04T07:29:47.965Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1412,7 +1412,8 @@
       "machine_id": "AF0B1C38CCA58E24E6EC59EA87A6AFDC50CB1160FBF201DD5C6E6DAF5CCA2129",
       "enabled": true,
       "installed": "2026-12-04T08:37:05.652Z",
-      "expires": "2027-01-03T08:37:05.652Z"
+      "expires": "2027-01-03T08:37:05.652Z",
+      "validatedAt": "2026-12-05T07:16:31.274Z"
     }
   ],
   "settings": {
