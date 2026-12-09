@@ -1449,6 +1449,14 @@
       "enabled": true,
       "installed": "2026-12-09T13:55:44.855Z",
       "expires": "2027-01-08T13:55:44.855Z"
+    },
+    {
+      "app": "POOL_HELPER_BETKING",
+      "shop_id": "606407-CSH-01",
+      "machine_id": "0203A95A305B45E5D9C6B5728C5C5E64CF72A20926E656178A437078AC94EF7D",
+      "enabled": true,
+      "installed": "2026-12-09T18:40:55.661Z",
+      "expires": "2027-01-08T18:40:55.661Z"
     }
   ],
   "settings": {
