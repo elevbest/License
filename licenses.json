@@ -1441,6 +1441,14 @@
       "expires": "2027-01-01T11:52:16.793Z",
       "derived_from": "BOOKING_QUEUE",
       "validatedAt": "2026-12-09T07:29:53.548Z"
+    },
+    {
+      "app": "POOL_HELPER_BET9JA",
+      "shop_id": "SANDRA",
+      "machine_id": "5011FA753E51EDC18984C1836536FBC06F33516ADE38805E70D8814512557E43",
+      "enabled": true,
+      "installed": "2026-12-09T13:55:44.855Z",
+      "expires": "2027-01-08T13:55:44.855Z"
     }
   ],
   "settings": {
