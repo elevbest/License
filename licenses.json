@@ -361,7 +361,7 @@
       "enabled": true,
       "installed": "2026-10-29T08:24:10.227Z",
       "expires": "2027-01-04T22:59:59.000Z",
-      "validatedAt": "2026-12-08T07:49:57.322Z",
+      "validatedAt": "2026-12-10T09:28:11.571Z",
       "attached": [
         {
           "machine_id": "4214FBB097BC7646DDCC22906265D9C2C4A45D7C501227C28DA2B67B692C5A2B",
@@ -643,7 +643,7 @@
       "enabled": true,
       "installed": "2026-11-06T07:49:12.441Z",
       "expires": "2026-12-06T07:49:12.441Z",
-      "validatedAt": "2026-12-10T09:28:20.861Z"
+      "validatedAt": "2026-12-08T19:24:30.903Z"
     },
     {
       "app": "BOOKING_QUEUE",
