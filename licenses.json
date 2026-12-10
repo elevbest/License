@@ -752,7 +752,7 @@
           "merged_from": []
         }
       ],
-      "validatedAt": "2026-12-10T23:00:18.636Z"
+      "validatedAt": "2026-12-10T09:44:49.282Z"
     },
     {
       "app": "POOL_HELPER_BET9JA",
@@ -906,7 +906,7 @@
       "installed": "2026-11-11T14:34:13.637Z",
       "expires": "2026-12-07T13:46:01.348Z",
       "derived_from": "BOOKING_QUEUE",
-      "validatedAt": "2026-12-10T08:32:22.940Z",
+      "validatedAt": "2026-12-10T23:00:18.917Z",
       "attached": [
         {
           "machine_id": "E62A006820FD1EBF98FEF76215BEAAE094940088F19398C5E9865DE4CE652846",
