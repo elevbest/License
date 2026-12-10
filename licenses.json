@@ -1458,6 +1458,14 @@
       "installed": "2026-12-09T18:40:55.661Z",
       "expires": "2027-01-08T18:40:55.661Z",
       "validatedAt": "2026-12-10T07:36:20.255Z"
+    },
+    {
+      "app": "POOL_HELPER_BET9JA",
+      "shop_id": "ONWA",
+      "machine_id": "5248F13DCDCF267A626E6C7A941AB98D40C70CCB9C44FE0FA8574B7F60A8A39D",
+      "enabled": true,
+      "installed": "2026-12-10T11:38:25.268Z",
+      "expires": "2027-01-09T11:38:25.268Z"
     }
   ],
   "settings": {
