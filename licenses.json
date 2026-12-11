@@ -1436,11 +1436,13 @@
       "app": "POOL_HELPER_BETKING",
       "shop_id": "5267702-CHACHIER1",
       "machine_id": "790A90954F4691BF6160D84EB61BD6B4A967E630620EEEDAF2EA2B5C7C95F888",
-      "enabled": true,
+      "enabled": false,
       "installed": "2026-12-08T07:53:46.046Z",
       "expires": "2027-01-01T11:52:16.793Z",
       "derived_from": "BOOKING_QUEUE",
-      "validatedAt": "2026-12-09T07:29:53.548Z"
+      "validatedAt": "2026-12-09T07:29:53.548Z",
+      "merged_into": "5267702",
+      "merged_at": "2026-12-11T07:57:25.946Z"
     },
     {
       "app": "POOL_HELPER_BET9JA",
