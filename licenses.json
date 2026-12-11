@@ -420,7 +420,7 @@
       "app": "POOL_HELPER_BETKING",
       "shop_id": "5267702",
       "machine_id": "D793B3FFF7862E3FC796CCA8CABA2085314CB358593E63DAB582B52E6C93FFCC",
-      "enabled": true,
+      "enabled": false,
       "installed": "2026-11-02T18:32:13.150Z",
       "expires": "2026-12-02T18:32:13.150Z",
       "validatedAt": "2026-12-11T07:56:19.728Z",
@@ -437,7 +437,9 @@
             }
           ]
         }
-      ]
+      ],
+      "merged_into": "5267702-CHACHIER1",
+      "merged_at": "2026-12-11T19:58:39.309Z"
     },
     {
       "app": "BOOKING_QUEUE",
@@ -1477,7 +1479,21 @@
       "installed": "2026-12-11T14:35:32.752Z",
       "expires": "2027-01-01T11:52:16.793Z",
       "derived_from": "BOOKING_QUEUE",
-      "validatedAt": "2026-12-11T14:35:35.515Z"
+      "validatedAt": "2026-12-11T14:35:35.515Z",
+      "attached": [
+        {
+          "machine_id": "D793B3FFF7862E3FC796CCA8CABA2085314CB358593E63DAB582B52E6C93FFCC",
+          "pc_name": "Computer1",
+          "at": "2026-12-11T19:58:39.309Z",
+          "merged_from": [
+            {
+              "shop_id": "5267702",
+              "expires": "2026-12-02T18:32:13.150Z",
+              "installed": "2026-11-02T18:32:13.150Z"
+            }
+          ]
+        }
+      ]
     }
   ],
   "settings": {
