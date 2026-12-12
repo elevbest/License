@@ -1518,6 +1518,14 @@
       "expires": "2027-01-04T22:59:59.000Z",
       "derived_from": "BOOKING_QUEUE",
       "validatedAt": "2026-12-12T07:33:25.638Z"
+    },
+    {
+      "app": "POOL_HELPER_BET9JA",
+      "shop_id": "TUNIHO",
+      "machine_id": "18E340F27CD31A21DFD34E116E4A301970CD5D1E9E8451E9ABCE4EC9D0D6637F",
+      "enabled": true,
+      "installed": "2026-12-12T10:13:41.175Z",
+      "expires": "2027-01-11T10:13:41.175Z"
     }
   ],
   "settings": {
