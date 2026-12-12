@@ -715,6 +715,12 @@
           "pc_name": "user3-PC",
           "at": "2026-11-13T09:07:11.152Z",
           "merged_from": []
+        },
+        {
+          "machine_id": "35A0B6235A59B095C20BF5A7B5DABCDAAE8C859120CFA0BC38A5B64E40763CC5",
+          "pc_name": "USER-PC",
+          "at": "2026-12-12T09:47:29.679Z",
+          "merged_from": []
         }
       ]
     },
