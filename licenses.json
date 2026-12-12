@@ -1424,7 +1424,15 @@
       "enabled": true,
       "installed": "2026-12-05T07:30:37.877Z",
       "expires": "2027-01-04T07:30:37.877Z",
-      "validatedAt": "2026-12-12T07:34:23.250Z"
+      "validatedAt": "2026-12-12T07:34:23.250Z",
+      "attached": [
+        {
+          "machine_id": "FE8D5C9C6F3A16AFDE5B87ADB8F93C09CBE91A1AFEE99CB3AC0D564994670F2D",
+          "pc_name": "DESKTOP-CSN5OTV",
+          "at": "2026-12-12T08:14:39.222Z",
+          "merged_from": []
+        }
+      ]
     },
     {
       "app": "POOL_HELPER_BET9JA",
