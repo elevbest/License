@@ -1201,7 +1201,15 @@
       "enabled": true,
       "installed": "2026-11-23T12:28:21.527Z",
       "expires": "2026-12-23T12:28:21.527Z",
-      "validatedAt": "2026-12-15T06:30:27.436Z"
+      "validatedAt": "2026-12-15T06:30:27.436Z",
+      "attached": [
+        {
+          "machine_id": "F32BBD4FADD7AB04F362C11D7717E83630EE0F574A21CAF3929C20070E20EF7D",
+          "pc_name": "chi-PC",
+          "at": "2026-12-15T07:47:40.014Z",
+          "merged_from": []
+        }
+      ]
     },
     {
       "app": "POOL_HELPER_BET9JA",
