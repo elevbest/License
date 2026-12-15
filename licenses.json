@@ -81,7 +81,7 @@
       "enabled": true,
       "installed": "2026-10-14T13:04:59.607Z",
       "expires": "2026-11-13T13:04:00.000Z",
-      "validatedAt": "2026-12-15T06:25:31.097Z",
+      "validatedAt": "2026-12-09T10:57:06.399Z",
       "revokedAt": "2026-10-14T13:33:06.499Z"
     },
     {
@@ -92,7 +92,7 @@
       "installed": "2026-10-14T13:36:32.097Z",
       "expires": "",
       "revokedAt": "2026-11-08T08:38:57.276Z",
-      "validatedAt": "2026-12-15T06:25:33.421Z"
+      "validatedAt": "2026-12-09T10:57:10.795Z"
     },
     {
       "app": "BOOKING_QUEUE",
@@ -101,7 +101,7 @@
       "enabled": true,
       "installed": "2026-10-14T14:09:24.882Z",
       "expires": "2027-01-04T22:59:59.000Z",
-      "validatedAt": "2026-12-09T14:53:45.023Z",
+      "validatedAt": "2026-12-15T06:25:33.138Z",
       "revokedAt": "2026-11-15T09:27:26.518Z"
     },
     {
