@@ -340,6 +340,12 @@
               "installed": "2026-11-11T08:47:43.732Z"
             }
           ]
+        },
+        {
+          "machine_id": "289EC392059FF2CA1AE74EF9E9F4230C60363FF2CBFF5A4F66A5F81EE02BCD7B",
+          "pc_name": "hp-PC",
+          "at": "2026-12-17T08:05:53.609Z",
+          "merged_from": []
         }
       ]
     },
