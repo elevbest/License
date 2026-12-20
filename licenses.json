@@ -1660,7 +1660,8 @@
       "machine_id": "32BAAD69E4F63B05D68533E6D4A2FBF73394DB7CD897585752FAE20F5A65499D",
       "enabled": true,
       "installed": "2026-12-20T09:05:56.108Z",
-      "expires": "2027-01-19T09:05:56.108Z"
+      "expires": "2027-01-19T09:05:56.108Z",
+      "validatedAt": "2026-12-20T10:22:57.347Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
