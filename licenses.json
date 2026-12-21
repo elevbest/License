@@ -1524,7 +1524,7 @@
       "app": "POOL_HELPER_BETKING",
       "shop_id": "606407-CSH-01",
       "machine_id": "0203A95A305B45E5D9C6B5728C5C5E64CF72A20926E656178A437078AC94EF7D",
-      "enabled": true,
+      "enabled": false,
       "installed": "2026-12-09T18:40:55.661Z",
       "expires": "2027-01-08T18:40:55.661Z",
       "validatedAt": "2026-12-21T07:18:45.725Z",
@@ -1535,7 +1535,9 @@
           "at": "2026-12-19T11:02:17.034Z",
           "merged_from": []
         }
-      ]
+      ],
+      "merged_into": "606407-CSH-04",
+      "merged_at": "2026-12-21T13:21:27.900Z"
     },
     {
       "app": "POOL_HELPER_BET9JA",
@@ -1677,6 +1679,18 @@
           "pc_name": "ACER5630",
           "at": "2026-12-20T09:44:41.724Z",
           "merged_from": []
+        },
+        {
+          "machine_id": "0203A95A305B45E5D9C6B5728C5C5E64CF72A20926E656178A437078AC94EF7D",
+          "pc_name": "ACER",
+          "at": "2026-12-21T13:21:27.900Z",
+          "merged_from": [
+            {
+              "shop_id": "606407-CSH-01",
+              "expires": "2027-01-08T18:40:55.661Z",
+              "installed": "2026-12-09T18:40:55.661Z"
+            }
+          ]
         }
       ],
       "validatedAt": "2026-12-21T07:18:08.018Z"
