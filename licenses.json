@@ -62,7 +62,7 @@
       "machine_id": "4437326D0E6BADA405143B4F34C71FAC39F3127149B6E323C7DE5777F1C87312",
       "enabled": true,
       "installed": "2026-10-14T09:51:00.663Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-18T10:36:18.959Z"
     },
     {
@@ -100,7 +100,7 @@
       "machine_id": "A50A373A413A43B8FCB5BBC36C0A8F1714BE373AAF9D98A9F58A5B5788F74DF5",
       "enabled": true,
       "installed": "2026-10-14T14:09:24.882Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-15T06:25:33.138Z",
       "revokedAt": "2026-11-15T09:27:26.518Z"
     },
@@ -110,7 +110,7 @@
       "machine_id": "FE37EAEA4FD067C5C99DC75C187D534216D5AAFA880B9B7B954473EFC48386B6",
       "enabled": true,
       "installed": "2026-10-19T09:20:56.983Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-11-24T18:53:12.738Z"
     },
     {
@@ -139,7 +139,7 @@
       "machine_id": "AA8AA76C0803AE63F436DDEC9ADE25677936C5865407B2736FDA1F7A0D268C46",
       "enabled": true,
       "installed": "2026-10-22T13:49:46.701Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T20:10:27.406Z"
     },
     {
@@ -171,7 +171,7 @@
       "machine_id": "8A16BB339F08680D0231B5B506D4031021CC1015E3EC5320BA55D5EF3488766D",
       "enabled": true,
       "installed": "2026-10-22T13:55:02.946Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T14:46:08.429Z"
     },
     {
@@ -191,7 +191,7 @@
       "machine_id": "84441A066C9CFDF4921F6B5ABE9E8B3D5189CB408C7CFECE7825ACEC8CE00D5D",
       "enabled": true,
       "installed": "2026-10-22T16:35:39.451Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T07:53:43.944Z",
       "attached": [
         {
@@ -234,7 +234,7 @@
       "machine_id": "4481609D541423349ED3BC926CCD66173E953485B35EBB5CAE709A3FB550ADB4",
       "enabled": true,
       "installed": "2026-10-23T09:23:17.115Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T09:16:27.060Z"
     },
     {
@@ -243,7 +243,7 @@
       "machine_id": "DD32987B59D2B1EE7B1A340E4F052F7D5A8A7387201CB15033EF8EEF7CCA177B",
       "enabled": true,
       "installed": "2026-10-23T12:59:37.804Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-20T07:54:11.985Z"
     },
     {
@@ -263,7 +263,7 @@
       "machine_id": "E96F17FB0AE35BDDC343577175B59562E6677D2AAA54ED4813AC4DD660DB6FEE",
       "enabled": true,
       "installed": "2026-10-23T18:10:53.374Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-10-26T08:40:51.502Z"
     },
     {
@@ -317,7 +317,7 @@
       "machine_id": "327F8F9B124880D1E2CFAC7951BD03B68586CA0E068F4A64F143C6D16CBE1078",
       "enabled": true,
       "installed": "2026-10-24T17:54:07.523Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T06:31:23.113Z"
     },
     {
@@ -326,7 +326,7 @@
       "machine_id": "14C441D0210D3D8A57C198E443F49902A6256DF4F79963D472E47AD8888ADCCC",
       "enabled": true,
       "installed": "2026-10-28T14:31:40.074Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T08:36:06.509Z",
       "attached": [
         {
@@ -361,7 +361,7 @@
       "machine_id": "72942210C7471A113D45D62BE7361DFEE87B10D7402727D3A98F775CE907AAC2",
       "enabled": true,
       "installed": "2026-10-28T18:10:18.336Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-18T09:07:57.662Z"
     },
     {
@@ -379,7 +379,7 @@
       "machine_id": "CB7C0AA9083461FB5A6BA702DAAE105EDA244D693C8EC6DFF9C7FC16E1DADD7F",
       "enabled": true,
       "installed": "2026-10-28T21:16:57.451Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T09:11:36.394Z"
     },
     {
@@ -388,7 +388,7 @@
       "machine_id": "869ED75163D44AA00EA65259B6C76C6E5B1DE2C72C0970D0CB174D09548B2EAA",
       "enabled": true,
       "installed": "2026-10-29T08:24:10.227Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T09:28:02.229Z",
       "attached": [
         {
@@ -423,7 +423,7 @@
       "machine_id": "E2DF1A6ED320FA519E7A1F1CF820CFED7E929B902ADD117C395414A1D3531006",
       "enabled": true,
       "installed": "2026-10-29T15:42:56.741Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T14:49:38.285Z"
     },
     {
@@ -432,7 +432,7 @@
       "machine_id": "5CE048CDB5B2124A76DC5BB229112162393947A97BFD9D9C52F9367DF1821B42",
       "enabled": true,
       "installed": "2026-10-31T10:49:04.862Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T01:15:20.107Z"
     },
     {
@@ -441,7 +441,7 @@
       "machine_id": "C9AB2F4F69471001DB59FB5294EA5590B83C9BA2385983A461951CF9DB0DEF73",
       "enabled": true,
       "installed": "2026-10-31T12:38:45.456Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T09:43:58.018Z"
     },
     {
@@ -475,7 +475,7 @@
       "machine_id": "D793B3FFF7862E3FC796CCA8CABA2085314CB358593E63DAB582B52E6C93FFCC",
       "enabled": true,
       "installed": "2026-11-02T19:02:12.777Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-19T07:51:35.020Z"
     },
     {
@@ -495,7 +495,7 @@
       "machine_id": "84CC4B2FFF640301D668071E8FE8322CF121912177C386337D934048EC590C40",
       "enabled": true,
       "installed": "2026-11-03T13:41:28.570Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T17:16:24.716Z"
     },
     {
@@ -504,7 +504,7 @@
       "machine_id": "A9DBBFA08261E7485A7504DF80CC3960C4F675E84A873C4A4AE7E38AEAED044D",
       "enabled": true,
       "installed": "2026-11-04T13:33:22.597Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T08:19:40.038Z"
     },
     {
@@ -575,7 +575,7 @@
       "machine_id": "7019EAAAEE7FA629482D92556B398C5B01F97E2FFA14273C75F0EBED715767EF",
       "enabled": true,
       "installed": "2026-11-05T18:31:07.813Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:26:13.687Z",
       "attached": [
         {
@@ -610,7 +610,7 @@
       "machine_id": "39E14C1C1A46DF52327A1D026CC8384392AC3B449EA9A848DF15BAB3F926FBDD",
       "enabled": true,
       "installed": "2026-11-05T18:52:32.757Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-11-10T10:18:09.260Z"
     },
     {
@@ -628,7 +628,7 @@
       "machine_id": "465C04AC80096CCAAFC17F049BE15AF12D47A2826EBFF6A8DCC46EA49FE41219",
       "enabled": true,
       "installed": "2026-11-05T20:09:15.046Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-19T08:35:45.420Z"
     },
     {
@@ -646,7 +646,7 @@
       "machine_id": "50F0F1E3FA9E50C6E402ECDD5166E7E5F6F34D9D2FA54F8C6842456DE056C32F",
       "enabled": true,
       "installed": "2026-11-05T21:41:10.648Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T11:15:20.172Z",
       "attached": [
         {
@@ -663,7 +663,7 @@
       "machine_id": "B46B528FD8ADFCBA480BB30D408564FA5AAA16CB85A4A1D2257294710145A309",
       "enabled": true,
       "installed": "2026-11-06T07:44:33.299Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T15:57:04.975Z"
     },
     {
@@ -681,7 +681,7 @@
       "machine_id": "A057AF3CD370C0483D69DB23BD5E46FC6E3AF5F7D5DD7EA2B4496FC435A5AE7B",
       "enabled": true,
       "installed": "2026-11-06T12:33:22.594Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-11-15T20:18:22.342Z"
     },
     {
@@ -690,7 +690,7 @@
       "machine_id": "32DC4DCA0CDBADC146F856B8A21055AFA98DDBD4F3396B3FF17D5C05BA48B995",
       "enabled": true,
       "installed": "2026-11-07T10:47:01.763Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T08:27:04.449Z"
     },
     {
@@ -699,7 +699,7 @@
       "machine_id": "BACD625AF98A3F9D5F0B41A742F10B727A89CA6F932BA5DB4269E199C7365AB1",
       "enabled": true,
       "installed": "2026-11-07T11:01:14.149Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T08:36:44.885Z"
     },
     {
@@ -708,7 +708,7 @@
       "machine_id": "467537E85C6252A639B976A70A95CEA18EA04A488B5FA1CE83BCB983C734B764",
       "enabled": true,
       "installed": "2026-11-07T12:34:21.093Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T15:21:24.608Z"
     },
     {
@@ -717,7 +717,7 @@
       "machine_id": "9E2E6F736F64CD3E99C1F8FBF6E3EFC0F34C4D9AEC940ED699EB8A6561F7DF9D",
       "enabled": true,
       "installed": "2026-11-07T13:39:34.603Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-14T00:02:28.558Z"
     },
     {
@@ -726,7 +726,7 @@
       "machine_id": "776ED5C98F488FDC30F4D9691ECCC63E084155B5DB1599E075FB7D9B7D8E4CB0",
       "enabled": true,
       "installed": "2026-11-07T13:46:01.348Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T11:40:18.719Z"
     },
     {
@@ -735,7 +735,7 @@
       "machine_id": "4642EF08AF547EE4BA6E583B5151842478F4C53C64BEE5FF11C2CDE5662C0471",
       "enabled": true,
       "installed": "2026-11-07T14:16:29.007Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T14:14:06.548Z",
       "attached": [
         {
@@ -769,7 +769,7 @@
       "machine_id": "8B0CC1C1A1C5CD1B5E3C2F8FE42C513CC3763041D73598E6CB732F4B2E47CA1C",
       "enabled": true,
       "installed": "2026-11-08T14:50:34.006Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T17:11:16.863Z"
     },
     {
@@ -796,7 +796,7 @@
       "machine_id": "63D8D0EFED06FE354F1EED0C280812CF17A1C008D3F88638E62D5427ABA0250D",
       "enabled": true,
       "installed": "2026-11-08T18:12:37.320Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-20T12:20:36.863Z"
     },
     {
@@ -816,7 +816,7 @@
       "machine_id": "C470B1B3DF859A1880A9D1DCA9A1B5D3B668478CFC5C12BE1BAAC2638DD29E7C",
       "enabled": true,
       "installed": "2026-11-08T18:32:46.800Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T19:56:05.321Z"
     },
     {
@@ -861,7 +861,7 @@
       "machine_id": "5D4A2311529FE3084FE9290BA04FD0002B9EF567B5C6468833D50D772BBEA345",
       "enabled": true,
       "installed": "2026-11-09T12:16:23.287Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T08:08:24.944Z"
     },
     {
@@ -894,7 +894,7 @@
       "machine_id": "0A7BBBEEAC6243A7A7CDF32EFB018E6E14600D1B1F98D3429B8CE5A3CF8540A8",
       "enabled": true,
       "installed": "2026-11-10T14:03:17.435Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-20T21:12:39.251Z"
     },
     {
@@ -903,7 +903,7 @@
       "machine_id": "594D677B60B02E61ABA4678BBF5BEC730919083E2A64CEC600FD97020E560F95",
       "enabled": true,
       "installed": "2026-11-10T17:08:52.774Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T08:10:04.433Z"
     },
     {
@@ -912,7 +912,7 @@
       "machine_id": "C61BA0560F0AEF02B76B25B96C82707CE0D04FBF726B0B9AD809A3E51CE8D5C0",
       "enabled": true,
       "installed": "2026-11-10T17:19:44.593Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T11:48:07.645Z",
       "attached": [
         {
@@ -964,7 +964,7 @@
       "machine_id": "AA9C52456DE700AE36BEAEF5E04F586A75BAB2A7A297893269A1D2B20EE2111F",
       "enabled": true,
       "installed": "2026-11-11T15:24:59.367Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "attached": [
         {
           "machine_id": "3DD6C3478F8FD148B29665B2134F9B73BBA9D7147348870DD3614A7A52C8766D",
@@ -1021,7 +1021,7 @@
       "machine_id": "F3A5BF61FADC0F399AD8E9D02F3FEE0650E7B3B5E3E6173A365CC65B69085C46",
       "enabled": true,
       "installed": "2026-11-12T09:31:43.867Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-19T09:55:03.092Z"
     },
     {
@@ -1030,7 +1030,7 @@
       "machine_id": "026A36CC4E8EE39F004CD965E9A77AD96B111866A145ED5BA5661ECA29B47FED",
       "enabled": true,
       "installed": "2026-11-12T10:46:32.171Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T07:35:43.935Z"
     },
     {
@@ -1039,7 +1039,7 @@
       "machine_id": "BDDED50484A365949800B56FC726346E5DFBF92A3DC7346BD2DE216B52E2EBAC",
       "enabled": true,
       "installed": "2026-11-12T12:00:02.503Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:17:45.418Z"
     },
     {
@@ -1067,7 +1067,7 @@
       "machine_id": "EDA6B50A4E01D74CEE1436C4A23C2E01B9DD444F328E8D2E62AD5C7598210FA6",
       "enabled": true,
       "installed": "2026-11-13T16:10:14.147Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T16:19:20.947Z"
     },
     {
@@ -1076,7 +1076,7 @@
       "machine_id": "AB4B62C51C579D096A9639F40CDD51A1905E4A6513873A4474EE0F5D9CE55999",
       "enabled": true,
       "installed": "2026-11-14T08:06:04.700Z",
-      "expires": "2027-01-04T22:59:59.000Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:51:07.144Z"
     },
     {
@@ -1085,7 +1085,7 @@
       "machine_id": "4D4FC85502DB870A5F2995D7D194B5A3A27F234D165689C9EBE5D6629F49A352",
       "enabled": true,
       "installed": "2026-11-16T07:55:29.300Z",
-      "expires": "2026-12-16T07:55:29.300Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-16T07:26:15.299Z"
     },
     {
@@ -1094,7 +1094,7 @@
       "machine_id": "B12BE8D0884551D4F5FF47CD4BF13A949D11F0F90C19BB0C704A8B3E0B5D705A",
       "enabled": true,
       "installed": "2026-11-16T13:54:05.001Z",
-      "expires": "2026-12-16T13:54:05.001Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-11-24T12:19:22.238Z"
     },
     {
@@ -1103,7 +1103,7 @@
       "machine_id": "B32266F98F699EB9449295B61CF168361C74574AA98D97012B4A4EFCC7B60E88",
       "enabled": true,
       "installed": "2026-11-17T21:13:26.315Z",
-      "expires": "2026-12-17T21:13:26.315Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-10T10:29:43.319Z"
     },
     {
@@ -1124,7 +1124,7 @@
       "machine_id": "E799B1FA5757E0B01CEF1A66895C43F3BB8D89179E0B466473ADD39874695CEE",
       "enabled": true,
       "installed": "2026-11-21T08:22:03.297Z",
-      "expires": "2026-12-21T08:22:03.297Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T07:32:56.863Z"
     },
     {
@@ -1133,7 +1133,7 @@
       "machine_id": "FB41A11C39AE3218D7D0E37DD659B05E7EFF0AD126B4D4E81D067D8761984D7E",
       "enabled": true,
       "installed": "2026-11-21T20:11:46.216Z",
-      "expires": "2026-12-21T20:11:46.216Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T07:34:47.063Z",
       "attached": [
         {
@@ -1150,7 +1150,7 @@
       "machine_id": "3EAB85B4FC93164708EEDB0D6D295960EE4A693063561E27CEACE106046AB895",
       "enabled": true,
       "installed": "2026-11-22T07:59:30.524Z",
-      "expires": "2026-12-22T07:59:30.524Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-14T12:53:39.021Z"
     },
     {
@@ -1159,7 +1159,7 @@
       "machine_id": "139E32B3B0B3B5DFE20A1D6154958E8BDC6245A9E512BF7A69A58412012A9911",
       "enabled": true,
       "installed": "2026-11-22T11:29:08.665Z",
-      "expires": "2026-12-22T11:29:08.665Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:00:12.910Z",
       "attached": [
         {
@@ -1194,7 +1194,7 @@
       "machine_id": "64B6C387E272CF09889EEAC08AD2F9946F4405E1F0A2B881F8C8A4F3C06C8AF3",
       "enabled": true,
       "installed": "2026-11-22T13:50:12.563Z",
-      "expires": "2026-12-22T13:50:12.563Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-16T17:56:39.555Z"
     },
     {
@@ -1203,7 +1203,7 @@
       "machine_id": "D517351836A9D4C1A738D6F973202484C972A9260FB85DD51A85E9205D33E7FD",
       "enabled": true,
       "installed": "2026-11-22T14:50:56.963Z",
-      "expires": "2026-12-22T14:50:56.963Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-12T09:46:42.668Z"
     },
     {
@@ -1212,7 +1212,7 @@
       "machine_id": "C0ECA966CAAEA1AA27A75674BBE48DE1382B38411767327C0ACE677642975D0E",
       "enabled": true,
       "installed": "2026-11-23T12:28:21.527Z",
-      "expires": "2026-12-23T12:28:21.527Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:07:36.671Z",
       "attached": [
         {
@@ -1229,7 +1229,7 @@
       "machine_id": "04E70F5EE058DDB578487994EB2AF74DDABAD96220A9A73C47DD474D4152C71E",
       "enabled": true,
       "installed": "2026-11-24T06:33:13.921Z",
-      "expires": "2026-12-24T06:33:13.921Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T05:52:42.300Z"
     },
     {
@@ -1238,7 +1238,7 @@
       "machine_id": "01E80FEE39891FE63C1C259481FDD078B28BEBF0E081C97BBCD9A0F8C3A8C3BC",
       "enabled": true,
       "installed": "2026-11-24T14:00:49.791Z",
-      "expires": "2026-12-24T14:00:49.791Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T10:41:06.359Z",
       "attached": [
         {
@@ -1283,7 +1283,7 @@
       "machine_id": "ACE6E9B9666C14D6500E2A2B0E6F0A63743E7E3CD28385C432DC722824B2FFAB",
       "enabled": true,
       "installed": "2026-11-25T18:25:02.474Z",
-      "expires": "2026-12-25T18:25:02.474Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:32:09.719Z"
     },
     {
@@ -1327,7 +1327,7 @@
       "machine_id": "5DD3ADF48BD5EF080D4B29F9542A8614DE5328E377E516154C51FE160A6C26C2",
       "enabled": true,
       "installed": "2026-11-27T08:10:06.114Z",
-      "expires": "2026-12-27T08:10:06.114Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T07:02:16.654Z"
     },
     {
@@ -1336,7 +1336,7 @@
       "machine_id": "188E47923AEEEE6D4FD8CBF70734055267DC8D73D5B8F21A73831426EAA4BD74",
       "enabled": true,
       "installed": "2026-11-27T11:03:46.995Z",
-      "expires": "2026-12-27T11:03:46.995Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:09:31.061Z"
     },
     {
@@ -1378,7 +1378,7 @@
       "machine_id": "04AD8C7E0026680A072A3636C0289A49B795AA894B810508DE339AEDF3682908",
       "enabled": true,
       "installed": "2026-11-28T09:20:41.594Z",
-      "expires": "2026-12-28T09:20:41.594Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T17:31:22.040Z"
     },
     {
@@ -1387,7 +1387,7 @@
       "machine_id": "F9B6178C3137E46A77DFC4FB9D499577AD3C43C97649BE848CA0F62529AD8093",
       "enabled": true,
       "installed": "2026-11-28T09:29:29.304Z",
-      "expires": "2026-12-28T09:29:29.304Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-16T17:58:25.034Z"
     },
     {
@@ -1420,7 +1420,7 @@
       "machine_id": "3300B7528AA1F1A3B7B743818BC8DFC4A62FDAEEB2BA556ECBC122F8C99A632F",
       "enabled": true,
       "installed": "2026-11-30T09:16:22.666Z",
-      "expires": "2026-12-30T09:16:22.666Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:14:43.330Z",
       "attached": [
         {
@@ -1455,7 +1455,7 @@
       "machine_id": "790A90954F4691BF6160D84EB61BD6B4A967E630620EEEDAF2EA2B5C7C95F888",
       "enabled": true,
       "installed": "2026-12-02T11:52:16.793Z",
-      "expires": "2027-01-01T11:52:16.793Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:22:39.537Z"
     },
     {
@@ -1464,7 +1464,7 @@
       "machine_id": "C908A62EB535DF593BE07E8E2BB2602B1F76076DC971124EB3CB86BF695998F2",
       "enabled": true,
       "installed": "2026-12-03T13:58:11.339Z",
-      "expires": "2027-01-02T13:58:11.339Z"
+      "expires": "2027-01-22T22:59:59.000Z"
     },
     {
       "app": "BOOKING_QUEUE",
@@ -1472,7 +1472,7 @@
       "machine_id": "AF0B1C38CCA58E24E6EC59EA87A6AFDC50CB1160FBF201DD5C6E6DAF5CCA2129",
       "enabled": true,
       "installed": "2026-12-04T08:37:05.652Z",
-      "expires": "2027-01-03T08:37:05.652Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:13:56.870Z"
     },
     {
@@ -1481,7 +1481,7 @@
       "machine_id": "644212895891597908DF69E9B29C16BB95BF07C254E13910DB9106479AAC99AC",
       "enabled": true,
       "installed": "2026-12-05T07:30:37.877Z",
-      "expires": "2027-01-04T07:30:37.877Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-21T21:36:55.504Z",
       "attached": [
         {
@@ -1498,7 +1498,7 @@
       "machine_id": "6C5C3C307E34490F4FE217CDE616448220DCFEC8EE2CAAC6DE5A951954060ACA",
       "enabled": true,
       "installed": "2026-12-05T09:56:02.102Z",
-      "expires": "2027-01-04T09:56:02.102Z"
+      "expires": "2027-01-22T22:59:59.000Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1518,7 +1518,7 @@
       "machine_id": "5011FA753E51EDC18984C1836536FBC06F33516ADE38805E70D8814512557E43",
       "enabled": true,
       "installed": "2026-12-09T13:55:44.855Z",
-      "expires": "2027-01-08T13:55:44.855Z"
+      "expires": "2027-01-22T22:59:59.000Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1545,7 +1545,7 @@
       "machine_id": "5248F13DCDCF267A626E6C7A941AB98D40C70CCB9C44FE0FA8574B7F60A8A39D",
       "enabled": true,
       "installed": "2026-12-10T11:38:25.268Z",
-      "expires": "2027-01-09T11:38:25.268Z"
+      "expires": "2027-01-22T22:59:59.000Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1591,7 +1591,7 @@
       "machine_id": "18E340F27CD31A21DFD34E116E4A301970CD5D1E9E8451E9ABCE4EC9D0D6637F",
       "enabled": true,
       "installed": "2026-12-12T10:13:41.175Z",
-      "expires": "2027-01-11T10:13:41.175Z"
+      "expires": "2027-01-22T22:59:59.000Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1645,7 +1645,7 @@
       "machine_id": "81659BA3C0078909C18A4CAE6EA099799A526BC01E0D7D572AFB9DFEE01081F7",
       "enabled": true,
       "installed": "2026-12-19T08:48:16.364Z",
-      "expires": "2027-01-18T08:48:16.364Z"
+      "expires": "2027-01-22T22:59:59.000Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1662,7 +1662,7 @@
       "machine_id": "32BAAD69E4F63B05D68533E6D4A2FBF73394DB7CD897585752FAE20F5A65499D",
       "enabled": true,
       "installed": "2026-12-20T09:05:56.108Z",
-      "expires": "2027-01-19T09:05:56.108Z",
+      "expires": "2027-01-22T22:59:59.000Z",
       "validatedAt": "2026-12-22T07:27:59.311Z"
     },
     {
