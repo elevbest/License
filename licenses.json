@@ -1712,6 +1712,14 @@
         }
       ],
       "validatedAt": "2026-12-23T07:08:56.926Z"
+    },
+    {
+      "app": "POOL_HELPER_BET9JA",
+      "shop_id": "CASHIER13161-02",
+      "machine_id": "251E73E23AAD07F1249128594D40F37F3B6D8577A5CFD8BAF2054DFDBC277FEB",
+      "enabled": true,
+      "installed": "2026-12-23T10:37:14.223Z",
+      "expires": "2027-01-22T10:37:14.223Z"
     }
   ],
   "settings": {
