@@ -1670,7 +1670,8 @@
       "enabled": true,
       "installed": "2026-12-19T08:52:46.012Z",
       "expires": "2027-01-18T08:48:16.364Z",
-      "derived_from": "BOOKING_QUEUE"
+      "derived_from": "BOOKING_QUEUE",
+      "validatedAt": "2026-12-23T09:28:53.934Z"
     },
     {
       "app": "BOOKING_QUEUE",
