@@ -1019,10 +1019,12 @@
       "app": "POOL_HELPER_BETKING",
       "shop_id": "7043003",
       "machine_id": "F3A5BF61FADC0F399AD8E9D02F3FEE0650E7B3B5E3E6173A365CC65B69085C46",
-      "enabled": true,
+      "enabled": false,
       "installed": "2026-11-12T09:31:43.867Z",
       "expires": "2027-01-22T22:59:59.000Z",
-      "validatedAt": "2026-12-24T13:42:01.716Z"
+      "validatedAt": "2026-12-24T13:42:01.716Z",
+      "merged_into": "RICHARD",
+      "merged_at": "2026-12-24T13:44:09.269Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -1672,7 +1674,21 @@
       "installed": "2026-12-19T08:52:46.012Z",
       "expires": "2027-01-18T08:48:16.364Z",
       "derived_from": "BOOKING_QUEUE",
-      "validatedAt": "2026-12-23T09:28:53.934Z"
+      "validatedAt": "2026-12-23T09:28:53.934Z",
+      "attached": [
+        {
+          "machine_id": "F3A5BF61FADC0F399AD8E9D02F3FEE0650E7B3B5E3E6173A365CC65B69085C46",
+          "pc_name": "Oprekin-PC",
+          "at": "2026-12-24T13:44:09.269Z",
+          "merged_from": [
+            {
+              "shop_id": "7043003",
+              "expires": "2027-01-22T22:59:59.000Z",
+              "installed": "2026-11-12T09:31:43.867Z"
+            }
+          ]
+        }
+      ]
     },
     {
       "app": "BOOKING_QUEUE",
