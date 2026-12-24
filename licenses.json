@@ -1764,7 +1764,8 @@
       "machine_id": "CD22004B56BEF58FE06DF276C6D66CAFD114928AD18021635E9337686A724DC2",
       "enabled": true,
       "installed": "2026-12-24T13:46:38.529Z",
-      "expires": "2027-01-23T13:46:38.529Z"
+      "expires": "2027-01-23T13:46:38.529Z",
+      "validatedAt": "2026-12-24T15:56:33.150Z"
     }
   ],
   "settings": {
