@@ -1749,6 +1749,14 @@
       "validatedAt": "2026-12-24T08:07:29.525Z",
       "merged_into": "5267702-CHACHIER1",
       "merged_at": "2026-12-24T08:09:36.819Z"
+    },
+    {
+      "app": "POOL_HELPER_BET9JA",
+      "shop_id": "BARJOHN",
+      "machine_id": "CD22004B56BEF58FE06DF276C6D66CAFD114928AD18021635E9337686A724DC2",
+      "enabled": true,
+      "installed": "2026-12-24T13:45:30.801Z",
+      "expires": "2027-01-23T13:45:30.801Z"
     }
   ],
   "settings": {
