@@ -1792,7 +1792,8 @@
       "machine_id": "7F8126277249F445F4A7E108CFE4284D2E3B8DAAE3BB74B60C24D839AC8993FC",
       "enabled": true,
       "installed": "2026-12-26T12:50:41.296Z",
-      "expires": "2027-01-25T12:50:41.296Z"
+      "expires": "2027-01-25T12:50:41.296Z",
+      "validatedAt": "2026-12-26T12:51:47.136Z"
     }
   ],
   "settings": {
