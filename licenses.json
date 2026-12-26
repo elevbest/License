@@ -1777,6 +1777,14 @@
       "expires": "2027-01-22T22:59:59.000Z",
       "derived_from": "BOOKING_QUEUE",
       "validatedAt": "2026-12-25T07:46:37.684Z"
+    },
+    {
+      "app": "POOL_HELPER_BETKING",
+      "shop_id": "UDSS1",
+      "machine_id": "7F8126277249F445F4A7E108CFE4284D2E3B8DAAE3BB74B60C24D839AC8993FC",
+      "enabled": true,
+      "installed": "2026-12-26T12:15:10.914Z",
+      "expires": "2027-01-25T12:15:10.914Z"
     }
   ],
   "settings": {
