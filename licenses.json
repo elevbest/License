@@ -1811,6 +1811,14 @@
       "enabled": true,
       "installed": "2026-12-29T11:15:28.969Z",
       "expires": "2027-01-28T11:15:28.969Z"
+    },
+    {
+      "app": "BOOKING_QUEUE",
+      "shop_id": "OMUOKO 2",
+      "machine_id": "DAFA55ABA2F8B6F55728C904D8DCD91950F36A0186EF579B1EC4550C99809422",
+      "enabled": true,
+      "installed": "2026-12-29T12:09:56.135Z",
+      "expires": "2027-01-28T12:09:56.135Z"
     }
   ],
   "settings": {
