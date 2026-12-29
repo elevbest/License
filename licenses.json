@@ -1795,6 +1795,14 @@
       "installed": "2026-12-26T12:50:41.296Z",
       "expires": "2027-01-25T12:50:41.296Z",
       "validatedAt": "2026-12-26T12:51:47.136Z"
+    },
+    {
+      "app": "POOL_HELPER_BETKING",
+      "shop_id": "OMUCHIORLU 2",
+      "machine_id": "FACEC759B5056EFFFAF4E5460F49A2DDBD01552D968D21737A43F2E4342B7105",
+      "enabled": true,
+      "installed": "2026-12-29T11:09:18.436Z",
+      "expires": "2027-01-28T11:09:18.436Z"
     }
   ],
   "settings": {
