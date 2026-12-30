@@ -1804,7 +1804,8 @@
       "machine_id": "FACEC759B5056EFFFAF4E5460F49A2DDBD01552D968D21737A43F2E4342B7105",
       "enabled": true,
       "installed": "2026-12-29T11:09:18.436Z",
-      "expires": "2027-01-28T11:09:18.436Z"
+      "expires": "2027-01-28T11:09:18.436Z",
+      "validatedAt": "2026-12-30T06:24:31.379Z"
     },
     {
       "app": "BOOKING_QUEUE",
