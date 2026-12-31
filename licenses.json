@@ -261,10 +261,12 @@
       "app": "POOL_HELPER_BETKING",
       "shop_id": "8135803-CSH-01",
       "machine_id": "E96F17FB0AE35BDDC343577175B59562E6677D2AAA54ED4813AC4DD660DB6FEE",
-      "enabled": true,
+      "enabled": false,
       "installed": "2026-10-23T18:10:53.374Z",
       "expires": "2027-01-22T22:59:59.000Z",
-      "validatedAt": "2026-12-31T10:13:33.578Z"
+      "validatedAt": "2026-12-31T10:13:33.578Z",
+      "merged_into": "GIFT2",
+      "merged_at": "2026-12-31T10:15:57.787Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
@@ -412,6 +414,18 @@
               "shop_id": "8135803",
               "expires": "2026-11-22T17:51:12.438Z",
               "installed": "2026-10-23T17:51:12.438Z"
+            }
+          ]
+        },
+        {
+          "machine_id": "E96F17FB0AE35BDDC343577175B59562E6677D2AAA54ED4813AC4DD660DB6FEE",
+          "pc_name": "BOSS2",
+          "at": "2026-12-31T10:15:57.787Z",
+          "merged_from": [
+            {
+              "shop_id": "8135803-CSH-01",
+              "expires": "2027-01-22T22:59:59.000Z",
+              "installed": "2026-10-23T18:10:53.374Z"
             }
           ]
         }
