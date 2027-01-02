@@ -1803,7 +1803,7 @@
       "enabled": true,
       "installed": "2026-12-26T12:15:10.914Z",
       "expires": "2027-01-25T12:15:10.914Z",
-      "validatedAt": "2026-12-30T08:54:52.563Z"
+      "validatedAt": "2027-01-02T07:35:26.362Z"
     },
     {
       "app": "BOOKING_QUEUE",
@@ -1812,7 +1812,7 @@
       "enabled": true,
       "installed": "2026-12-26T12:50:41.296Z",
       "expires": "2027-01-25T12:50:41.296Z",
-      "validatedAt": "2027-01-02T07:35:26.335Z"
+      "validatedAt": "2026-12-31T08:03:14.966Z"
     },
     {
       "app": "POOL_HELPER_BETKING",
