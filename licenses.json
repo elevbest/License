@@ -1886,6 +1886,15 @@
         }
       ],
       "validatedAt": "2027-01-01T13:20:52.954Z"
+    },
+    {
+      "app": "POOL_HELPER_BETKING",
+      "shop_id": "5267702",
+      "machine_id": "D793B3FFF7862E3FC796CCA8CABA2085314CB358593E63DAB582B52E6C93FFCC",
+      "enabled": true,
+      "installed": "2027-01-02T07:37:16.206Z",
+      "expires": "2027-01-22T22:59:59.000Z",
+      "derived_from": "BOOKING_QUEUE"
     }
   ],
   "settings": {
